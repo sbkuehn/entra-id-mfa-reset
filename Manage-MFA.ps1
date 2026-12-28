@@ -19,7 +19,7 @@ param(
 )
 
 function Show-Menu {
-    Write-Host "Select an MFA reset action for $UserPrincipalName:"
+    Write-Host "Select an MFA reset action for ${UserPrincipalName}:"
     Write-Host "1. Force re-register MFA (clear all methods)"
     Write-Host "2. Revoke MFA sessions (force MFA prompt again)"
     Write-Host "3. Remove a specific MFA method"
